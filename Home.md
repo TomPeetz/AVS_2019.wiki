@@ -2,7 +2,7 @@ Aufgaben:
 
 * Paper/Exposé schreiben (erledigt) 
 * auf Technologien festlegen --> KI in Python 
-* Parallelisierung --> MPI 
+* Parallelisierung --> MPI (Message Passing Interface) 
 * Daten bereitstellen 
 * Simulation ans Laufen kriegen 
 * Festlegen von Kreuzungstypen --> Erst Mal Ampeln gegen Kreisverkehre austauschen (Erst mal einfache Dinge)
