@@ -5,7 +5,7 @@ Aufgaben:
 * Parallelisierung --> MPI (Message Passing Interface) 
 * Daten bereitstellen 
 * Simulation ans Laufen kriegen 
-* Festlegen von Kreuzungstypen --> Erst Mal Ampeln gegen Kreisverkehre austauschen (Erst mal einfache Dinge)
+* Festlegen von Kreuzungstypen --> Erst einmal Ampeln gegen Kreisverkehre austauschen (Erst einmal einfache Dinge)
 * Austauschen von Kreuzungstypen automatisieren 
 * Fitnessfunktion festlegen
 * Genetischen Algorithmus schreiben
