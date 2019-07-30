@@ -20,4 +20,9 @@
 * * Mutation
 * Bestes Ergebnis auswerten + anzeigen
 
-## Dokumentation (Birsen, Thomas, Sebastian, David)
+## Dokumentation (Birsen, Thomas, Sebastian, David) 
+* Pro Person 20-30 Seiten Doku
+
+### Theoretischer Teil der Doku (Birsen, Thomas)
+
+### Praxisbezogener Teil der Doku (Sebastian, David)
