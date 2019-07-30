@@ -24,5 +24,10 @@
 * Pro Person 20-30 Seiten Doku
 
 ### Theoretischer Teil der Doku (Birsen, Thomas)
+* Abgrenzung des Forschungsfelds & thematische Aktualisierung
+* Ampelkreuzungen oder Kreisverkehre?
+* Projektziele
+* Verteilte Softwaresysteme
+* Message Passing Interface (Was ist das? Welche Implementierung gibt es?, Funktionen, Warum wollen wir diese Technik verwenden)
 
 ### Praxisbezogener Teil der Doku (Sebastian, David)
