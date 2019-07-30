@@ -34,6 +34,6 @@
 ### Praxisbezogener Teil der Doku (Sebastian, David)
 * Beschreibung der Implementierung
 * Architektur
-* Ergebnissicherung (Statistiken über Verbesserung des Verkehrsflusses, Mehr Kreuzungen oder Ampeln? Performancegewinn durch Verteilung)
+* Ergebnissicherung (Statistiken über Verbesserung des Verkehrsflusses, mehr Kreuzungen oder Ampeln? Performancegewinn durch Verteilung)
 * Lessons Learned
 * etc.
