@@ -29,5 +29,10 @@
 * Projektziele
 * Verteilte Softwaresysteme
 * Message Passing Interface (Was ist das? Welche Implementierung gibt es?, Funktionen, Warum wollen wir diese Technik verwenden)
+* etc.
 
 ### Praxisbezogener Teil der Doku (Sebastian, David)
+* Beschreibung der Implementierung
+* Architektur
+* Lessons Learned
+* etc.
