@@ -1,6 +1,8 @@
-Aufgaben:
+# Aufgaben:
 
-* Paper/Exposé schreiben (erledigt) 
+## Paper/Exposé schreiben (erledigt) 
+
+## Implementierung (Dennis, Nils, Tom, Franzi)
 * auf Technologien festlegen --> KI in Python 
 * Parallelisierung --> MPI (Message Passing Interface) 
 * Daten bereitstellen 
@@ -17,4 +19,5 @@ Aufgaben:
 * * Rekombination
 * * Mutation
 * Bestes Ergebnis auswerten + anzeigen
-* Doku schreiben
+
+## Dokumentation (Birsen, Thomas, Sebastian, David)
