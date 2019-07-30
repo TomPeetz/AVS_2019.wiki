@@ -27,9 +27,11 @@
 * Abgrenzung des Forschungsfelds & thematische Aktualisierung
 * Ampelkreuzungen oder Kreisverkehre?
 * Projektziele
-* Verteilte Softwaresysteme
+* Künstliche Intelligenz (Was ist das? Welche Programmiersprachen kommen in Frage? Warum gerade Python?) 
+* Parallelisierung 
 * Message Passing Interface (Was ist das? Welche Implementierung gibt es?, Funktionen, Warum wollen wir diese Technik verwenden)
-* etc.
+* CORBA 
+* etc.  
 
 ### Praxisbezogener Teil der Doku (Sebastian, David)
 * Beschreibung der Implementierung
