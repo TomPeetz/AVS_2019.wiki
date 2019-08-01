@@ -27,11 +27,12 @@
 * Abgrenzung des Forschungsfelds & thematische Aktualisierung
 * Ampelkreuzungen oder Kreisverkehre?
 * Projektziele
-* Künstliche Intelligenz (Was ist das? Welche Programmiersprachen kommen in Frage? Warum gerade Python?) 
+* Künstliche Intelligenz (Was ist das? Welche Programmiersprachen kommen in Frage? Vor- und Nachteile, Warum gerade Python?) 
+
 * Parallelisierung 
-* Message Passing Interface (Was ist das? Welche Implementierung gibt es?, Funktionen, Warum wollen wir diese Technik verwenden)
-* CORBA 
-* etc.  
+  * Message Passing Interface (Was ist das? Welche Implementierung gibt es?, Funktionen, Warum wollen wir diese Technik verwenden)
+  * CORBA (Was ist das? OMG, OMA/ORB, Architektur, IDL) 
+  * etc.  
 
 ### Praxisbezogener Teil der Doku (Sebastian, David)
 * Beschreibung der Implementierung
